@@ -1,0 +1,13 @@
+[app]
+name = "StockResearch"
+environment = "TEST"
+
+[paths]
+# Relative paths are resolved against the project root.
+runtime_dir = "runtime"
+
+[database]
+filename = "stockresearch.duckdb"
+
+[logging]
+level = "INFO"
